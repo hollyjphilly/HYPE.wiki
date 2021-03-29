@@ -9,3 +9,5 @@ Welcome to the HYPE wiki!
 * [Technologies & Technical Challenges](https://github.com/hollyjphilly/HYPE/wiki/Technologies-&-Technical-Challenges)
 
 * [Group Members & Work Breakdown](https://github.com/hollyjphilly/HYPE/wiki/Group-Members-&-Work-Breakdown)
+
+* [UI Brainstorm & Wireframing](https://jamboard.google.com/d/1BgkmInOELLaHQWA5yN3CrY0YG3POn9i5OvheVi-5vMw/edit?usp=sharing)
