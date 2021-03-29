@@ -6,6 +6,6 @@ HYPE is a social networking app for adults who haven't outgrown schoolyard games
 
 - Ability to create your own event with a specified game type, max capacity, and location
 
-- A searchable events index to help find a game of your favorite sport, with the right kind of snacks
+- An events index to help find a game of your favorite sport, with the right kind of snacks
 
 - A map feature that lets you find the games closest to you
