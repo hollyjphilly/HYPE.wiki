@@ -1,5 +1,11 @@
 ## Functionality and MVP (Minimum Viable Product) List
 
+### User Authentication
+* Allows for secure user registration and login
+
+### Heroku Hosting
+* A live version of the app will be available for demo on heroku
+
 ### Events Index
 * Users will have access to the events index page
 * Events index will show the user a list of events
@@ -31,3 +37,10 @@
 ### Bonus: Kudos
 * Users can give Kudos to other users
 * Kudos are displayed on user dashboards
+
+### README
+Once the rest of the project is complete, the repo will include a readme outlining:
+* Initial goals
+* Challenges we overcame
+* Technologies successfully inc
+* How to use the final product
