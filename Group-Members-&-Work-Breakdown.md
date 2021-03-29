@@ -9,19 +9,37 @@
 
 ## Work Breakdown
 ***
-### March 28
-* Finalize Backend Routes and DB Schema structure - All
-* Setup project skeleton and User Authentication - All
 
 ### March 29
-* Finish setting up work from Sunday
-* Seed database with users and events
-* Create 
+* Setup project skeleton - All
+* Outline backend routes and frontend routes - All
+
+* Sessions / User Authentication - Member 1
+
+* Model/DB Schema + Validations for Users - Member 2
+* Backend Routes for routes > api > users
+* Seed database with users
+
+* Model/DB Schema + Validations structure for Events - Member 3
+* Backend Routes for routes > api > events
+* Seed database with events
+
+* Frontend Routes & Components for frontend > components > app.jsx - Member 4
 
 ### March 30
+* Finishing up Day 1
+* Dashboard/Profile MVP
 
 ### March 31
+* Create Event Modal
+* Basic Event Show Page
+* Joining Event capabilities
 
 ### April 1
+* Google Maps API integration
+* Adjust Event model to have JSON location information
 
 ### April 2
+* Finishing touches, bug fixes, presentation practice, final push to heroku -All
+* Pizza party - All
+
