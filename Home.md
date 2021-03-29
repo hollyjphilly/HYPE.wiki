@@ -2,9 +2,9 @@ Welcome to the HYPE wiki!
 
 # HYPE Design Documents
 
-* [Background & Overview](https://github.com/hollyjphilly/HYPE/wiki/Background-and-Overview)
+* [Background & Overview](https://github.com/hollyjphilly/HYPE/wiki/Background-&-Overview)
 
-* [Functionality & MVP](https://github.com/hollyjphilly/HYPE/wiki/Functionality-and-MVP)
+* [Functionality & MVP](https://github.com/hollyjphilly/HYPE/wiki/Functionality-&-MVP)
 
 * [Technologies & Technical Challenges](https://github.com/hollyjphilly/HYPE/wiki/Technologies-&-Technical-Challenges)
 
