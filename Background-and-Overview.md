@@ -1,6 +1,6 @@
 ## Background & Overview
 
-HYPE is a social networking app for adults who haven't outgrown schoolyard games. Users can create and join-in on intramural sporting events, including hide-and-go-seek, freeze tag, ultimate frisbee, sardines, and capture the flag. This app will allow our clients to not only find fun ways to exercise, but will also allow them to log the memories and form long-lasting friendships. The HYPE app will include:
+HYPE is a social networking app for adults who haven't outgrown schoolyard games. Users can create and join-in on intramural sporting events, including hide-and-go-seek, dodge-ball, freeze tag, sardines, and capture the flag. This app will allow our users to not only find fun ways to exercise, but will also allow them to log the memories and form long-lasting friendships. The HYPE app will include:
 
 - Personal profiles for each user
 
