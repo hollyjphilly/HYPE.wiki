@@ -23,4 +23,11 @@
 ### Event Location Map
 * The event show page will have a map
 * A pin will be dropped on the map with the event's location
-* Users can click on a button below the map to get directions 
+* Users can click on a button below the map to get directions
+
+### Bonus: Search
+* Users can search for Events near them
+
+### Bonus: Kudos
+* Users can give Kudos to other users
+* Kudos are displayed on user dashboards
