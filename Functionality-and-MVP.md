@@ -1,4 +1,4 @@
-# Functionality and MVP (Minimum Viable Product) List
+## Functionality and MVP (Minimum Viable Product) List
 
 ### Events Index
 * Users will have access to the events index page
@@ -12,7 +12,7 @@
 
 ### Create an Event
 * Logged-in users will have the ability to create an event
-* Users will populate fields: title, description, game/sport, time, location
+* Users will populate fields: title, description, game/sport, max capacity, time, location
 * Submitted event will appear on Event Index
 
 ### Event Show Page
