@@ -13,17 +13,13 @@
 ### March 29
 * Setup project skeleton - All
 * Outline backend routes and frontend routes - All
-<br/>
 * Sessions / User Authentication - Member 1
-<br/>
 * Model/DB Schema + Validations for Users - Member 2
 * Backend Routes for routes > api > users
 * Seed database with users
-<br/>
 * Model/DB Schema + Validations structure for Events - Member 3
 * Backend Routes for routes > api > events
 * Seed database with events
-<br/>
 * Frontend Routes & Components for frontend > components > app.jsx - Member 4
 
 ### March 30
