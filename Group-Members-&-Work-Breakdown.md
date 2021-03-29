@@ -3,7 +3,7 @@
 
 | ![Alec Caro](https://i.ibb.co/jvCDtCD/alec-caro.jpg) | ![Hammad Khalid](https://i.ibb.co/VSFy3Gw/IMG-5549.jpg) | ![Holly Phillips](https://i.ibb.co/hZNqC9S/Holly-Phillips.png) | "Chico's Dad" |
 |----------------|---------|-----|----|
-| <p align="center">Alec Caro</p> | <p align="center">Hammad Khalid</p> | <p align="center">Holly Phillips</p> | <p align="center">Stewart Morales</p> |
+| <p align="center">Alec Caro<br/>Project Lead & Fullstack</p> | <p align="center">Hammad Khalid<br/>Backend Lead</p> | <p align="center">Holly Phillips<br/>Frontend Lead</p> | <p align="center">Stewart Morales<br/>Fullstack Dev</p> |
 
 <br />
 
@@ -13,17 +13,17 @@
 ### March 29
 * Setup project skeleton - All
 * Outline backend routes and frontend routes - All
-
+<br/>
 * Sessions / User Authentication - Member 1
-
+<br/>
 * Model/DB Schema + Validations for Users - Member 2
 * Backend Routes for routes > api > users
 * Seed database with users
-
+<br/>
 * Model/DB Schema + Validations structure for Events - Member 3
 * Backend Routes for routes > api > events
 * Seed database with events
-
+<br/>
 * Frontend Routes & Components for frontend > components > app.jsx - Member 4
 
 ### March 30
