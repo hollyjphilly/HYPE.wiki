@@ -1,7 +1,7 @@
 ## HYPE Co-Founders
 ***
 
-| ![Alec Caro](https://i.ibb.co/jvCDtCD/alec-caro.jpg) | ![Hammad Khalid](https://i.ibb.co/VSFy3Gw/IMG-5549.jpg) | ![Holly Phillips](https://i.ibb.co/hZNqC9S/Holly-Phillips.png) | "Chico's Dad" |
+| ![Alec Caro](https://i.ibb.co/jvCDtCD/alec-caro.jpg) | ![Hammad Khalid](https://i.ibb.co/VSFy3Gw/IMG-5549.jpg) | ![Holly Phillips](https://i.ibb.co/hZNqC9S/Holly-Phillips.png) | ![Stewart Morales](https://i.ibb.co/10FSPjJ/IMG-0876.png) |
 |----------------|---------|-----|----|
 | <p align="center">Alec Caro<br/>Project Lead & Fullstack</p> | <p align="center">Hammad Khalid<br/>Backend Lead</p> | <p align="center">Holly Phillips<br/>Frontend Lead</p> | <p align="center">Stewart Morales<br/>Fullstack Dev</p> |
 
