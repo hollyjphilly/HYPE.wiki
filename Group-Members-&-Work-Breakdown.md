@@ -38,9 +38,9 @@ Frontend
 
 Backend
 * Dashboard/Profile MVP
-* >> when on /users/:user_id the response contains user info in addition to the user's hostedEvents and attendingEvents
+>> when on /users/:user_id the response contains user info in addition to the user's hostedEvents and attendingEvents
 * Joining Event
-* need user_id and event_id, make update route events/:event_id > usersAttending and add :user_id
+>> need user_id and event_id, make update route events/:event_id > usersAttending and add :user_id
 * Research MongoDB Referencing to figure out how to create relations
 
 ### March 31
