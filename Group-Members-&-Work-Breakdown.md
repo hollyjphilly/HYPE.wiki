@@ -13,23 +13,39 @@
 ### March 29
 * Setup project skeleton - All
 * Outline backend routes and frontend routes - All
-* Sessions / User Authentication - Member 1
-* Model/DB Schema + Validations for Users - Member 2
-* Backend Routes for routes > api > users
-* Seed database with users
-* Model/DB Schema + Validations structure for Events - Member 3
-* Backend Routes for routes > api > events
-* Seed database with events
-* Frontend Routes & Components for frontend > components > app.jsx - Member 4
+
+Frontend
+* Frontend Routes, Actions, Components, Axios Requests, Reducers for frontend > components - Holly
+
+Backend
+* Sessions / User Authentication - Hammad
+* Model/DB Schema + Validations for Users - Stewart
+* Backend Routes for routes > api > users - Hammad
+* Seed database with users - Hammad
+* Model/DB Schema + Validations structure for Events - Stewart
+* Backend Routes for routes > api > events - Hammad
+* Seed database with events - Hammad
 
 ### March 30
-* Finishing up Day 1
+* Learn how to bug hunt on frontend and finish fixing stop sign up with same username - All
+
+Frontend
+* Make auth errors render
+* Style Splash page
+* Create Event Index component
+* Style Event Index/events page
+* Conditionally render Join Event button based on max capacity
+
+Backend
 * Dashboard/Profile MVP
+* >> when on /users/:user_id the response contains user info in addition to the user's hostedEvents and attendingEvents
+* Joining Event
+* need user_id and event_id, make update route events/:event_id > usersAttending and add :user_id
+* Research MongoDB Referencing to figure out how to create relations
 
 ### March 31
 * Create Event Modal
 * Basic Event Show Page
-* Joining Event capabilities
 
 ### April 1
 * Google Maps API integration
