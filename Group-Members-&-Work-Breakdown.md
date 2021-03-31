@@ -33,8 +33,8 @@ Frontend
 * Make auth errors render
 * Style Splash page
 * Create Event Index component
-* Style Event Index/events page
 * Conditionally render Join Event button based on max capacity
+* Basic Event Show Component
 
 Backend
 * Dashboard/Profile MVP
@@ -44,11 +44,14 @@ Backend
 * Research MongoDB Referencing to figure out how to create relations
 
 ### March 31
+* Style Sessions
+* Style Event Index/events page
 * Create Event Modal
-* Basic Event Show Page
+* Build Dashboard/Profile component
+* Add thunk action creator and refactor events slice of state
+* Google Maps API integration
 
 ### April 1
-* Google Maps API integration
 * Adjust Event model to have JSON location information
 
 ### April 2
