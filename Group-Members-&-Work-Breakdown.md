@@ -46,13 +46,14 @@ Backend
 ### March 31
 * Style Sessions
 * Style Event Index/events page
-* Create Event Modal
-* Build Dashboard/Profile component
 * Add thunk action creator and refactor events slice of state
 * Google Maps API integration
 
 ### April 1
 * Adjust Event model to have JSON location information
+* Create Event - make it actually a modal and button in navbar
+* Finish Show Event
+* Finish Dashboard/Profile component
 
 ### April 2
 * Finishing touches, bug fixes, presentation practice, final push to heroku -All
