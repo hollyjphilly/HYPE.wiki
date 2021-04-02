@@ -12,4 +12,4 @@
 
 * [UI Brainstorm & Wireframing](https://jamboard.google.com/d/1BgkmInOELLaHQWA5yN3CrY0YG3POn9i5OvheVi-5vMw/edit?usp=sharing)
 
-<img src="https://i.ibb.co/mTYrnMW/fistbump.png" alt="pic of founders fistbumping">
+<img src="https://drive.google.com/uc?export=view&id=1224RPsBe7IwFdUaq0XleigPqUGrrFCD4" alt="gifgifmov" border="0">
