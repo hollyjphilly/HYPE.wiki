@@ -59,3 +59,4 @@ Backend
 * Finishing touches, bug fixes, presentation practice, final push to heroku -All
 * Pizza party - All
 
+<img src="https://drive.google.com/uc?export=view&id=1224RPsBe7IwFdUaq0XleigPqUGrrFCD4" alt="gifgifmov" border="0">
