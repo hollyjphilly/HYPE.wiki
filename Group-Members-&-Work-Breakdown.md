@@ -60,10 +60,21 @@ Backend
 * Pizza party - All
 
 ### After Sprint
-* Map rerendering
+DONE--
 * Login persisting
-* Format Event Show Page, Fix Join Button Words, Ensure Join button works in all login varieties
+* Fix Join Button Words
 * Fix Create Event Form, Remove Sport
+
+TODO---
+* Fix join button to prompt login if logged out
+* Map rerendering
+* Format Event Show Page, show address
+* Fix create event form styling (map, scroll, address)
 * Add images to event index
+* README
+* Add an about page with portfolio links, update navbar with links
+* Finish edit profile modal
+* Fix footer "jumping up"
+* Remove console logs
 
 <img src="https://drive.google.com/uc?export=view&id=1224RPsBe7IwFdUaq0XleigPqUGrrFCD4" alt="gifgifmov" border="0">
