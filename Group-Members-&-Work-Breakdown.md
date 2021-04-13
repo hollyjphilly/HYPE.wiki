@@ -63,7 +63,7 @@ Backend
 * Map rerendering
 * Login persisting
 * Format Event Show Page, Fix Join Button Words, Ensure Join button works in all login varieties
-* Fix Event Form, Remove Sport
+* Fix Create Event Form, Remove Sport
 * Add images to event index
 
 <img src="https://drive.google.com/uc?export=view&id=1224RPsBe7IwFdUaq0XleigPqUGrrFCD4" alt="gifgifmov" border="0">
