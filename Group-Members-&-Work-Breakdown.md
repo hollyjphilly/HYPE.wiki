@@ -64,16 +64,18 @@ DONE--
 * Login persisting
 * Fix Join Button Words
 * Fix Create Event Form, Remove Sport
+* Fix join button to prompt login if logged out
+* Format Event Show Page
+* Fix create event form styling (map, scroll, address)
 
 TODO---
-* Fix join button to prompt login if logged out
-* Map rerendering
-* Format Event Show Page, show address
-* Fix create event form styling (map, scroll, address)
+* Map rerendering - Alec
+* show address on Event Show
+* Create Event window auto closes and shows event index on submit
 * Add images to event index
-* README
+* README - Alec
 * Add an about page with portfolio links, update navbar with links
-* Finish edit profile modal
+* Finish edit profile modal - Holly
 * Fix footer "jumping up"
 * Remove console logs
 * Fix url issue: clicking login results in url: http://localhost:3000/login#/login, does this happen in prod?
