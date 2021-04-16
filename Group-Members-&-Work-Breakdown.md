@@ -79,5 +79,6 @@ TODO---
 * Fix footer "jumping up"
 * Remove console logs
 * Fix url issue: clicking login results in url: http://localhost:3000/login#/login, does this happen in prod?
+* Heroku pinging for faster loading
 
 <img src="https://drive.google.com/uc?export=view&id=1224RPsBe7IwFdUaq0XleigPqUGrrFCD4" alt="gifgifmov" border="0">
