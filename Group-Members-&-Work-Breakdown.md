@@ -70,12 +70,13 @@ DONE--
 
 TODO---
 * Map rerendering - Alec
-* show address on Event Show
-* Create Event window auto closes and shows event index on submit
-* Add images to event index
 * README - Alec
-* Add an about page with portfolio links, update navbar with links
+* show address on Event Show - Holly & Alec
 * Finish edit profile modal - Holly
+
+
+* Create Event window auto closes and shows event index on submit
+* Add an about page with portfolio links, update navbar with links
 * Fix footer "jumping up"
 * Remove console logs
 * Fix url issue: clicking login results in url: http://localhost:3000/login#/login, does this happen in prod?
