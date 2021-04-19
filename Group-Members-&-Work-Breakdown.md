@@ -67,22 +67,19 @@ DONE--
 * Fix join button to prompt login if logged out
 * Format Event Show Page
 * Fix create event form styling (map, scroll, address)
-
-TODO---
-* Map rerendering - Alec
-* README - Alec
-* show address on Event Show - Holly & Alec
-* Finish edit profile modal - Holly
-* update navbar with links
-
+* Create Event window auto closes and shows event show on submit - Hammad
 * center search bar - Stew
 * "Check out the hype github" - Stew
+* show address on Event Show - Hammad & Holly & Alec
+* update navbar with links
+* Map rerendering - Alec
+
+TODO---
+
+* README - Alec
+* Finish edit profile modal - Holly
 * Fix footer "jumping up" - Stew
-
-* Create Event window auto closes and shows event index on submit - Hammad
 * Remove console logs, redux logger - Hammad
-
 * Heroku pinging for faster loading
-
 * Fix url issue: clicking login results in url: http://localhost:3000/login#/login, does this happen in prod?
 * Add images to event index
